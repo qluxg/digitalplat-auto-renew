@@ -2,22 +2,22 @@
   "domains": {
     "l*********0.dpdns.org": {
       "expiry_date": "2027-05-08",
-      "days_remaining": 152,
+      "days_remaining": 145,
       "renew_before_days": 120,
       "lifecycle_type": "permanent",
       "status": "ok",
       "last_action": "permanent",
-      "checked_at": "2026-12-07T15:25:39+00:00"
+      "checked_at": "2026-12-14T20:55:44+00:00"
     },
     "l*********1.dpdns.org": {
       "expiry_date": "2027-11-12",
-      "days_remaining": 340,
+      "days_remaining": 333,
       "renew_before_days": 120,
       "lifecycle_type": "permanent",
       "status": "ok",
       "last_action": "permanent",
-      "checked_at": "2026-12-07T15:25:39+00:00"
+      "checked_at": "2026-12-14T20:55:44+00:00"
     }
   },
-  "last_run_at": "2026-12-07T15:25:39+00:00"
+  "last_run_at": "2026-12-14T20:55:44+00:00"
 }
